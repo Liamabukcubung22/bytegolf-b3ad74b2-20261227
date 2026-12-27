@@ -1,4 +1,1 @@
-import fs from "fs";
-const name = fs.readdirSync("/input")[0];
-const text = fs.readFileSync("/input/" + name, "utf8");
-fs.writeFileSync("/output/" + name.replace(".in", ".out"), text.replace(/([^\n])([^\n])/gu, "$2$1"));
+import fs from"fs";let[n]=fs.readdirSync("/input"),s="",p="",c;for(c of fs.readFileSync("/input/"+n,"utf8"))c=="\n"?(s+=p+c,p=""):p?(s+=c+p,p=""):p=c;fs.writeFileSync("/output/"+n.slice(0,-2)+"out",s+p)
