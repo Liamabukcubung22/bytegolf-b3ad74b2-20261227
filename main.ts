@@ -1,1 +1,2 @@
-import fs from"fs";let[n]=fs.readdirSync("/input"),s="",p="",c;for(c of fs.readFileSync("/input/"+n,"utf8"))c=="\n"?(s+=p+c,p=""):p?(s+=c+p,p=""):p=c;fs.writeFileSync("/output/"+n.slice(0,-2)+"out",s+p)
+import fs from"fs";let[n]=fs.readdirSync("/input"),s="",p=s,c;
+for(c of fs.readFileSync("/input/"+n,"utf8"))c=="\n"?(s+=p+c,p=""):p?(s+=c+p,p=""):p=c;fs.writeFileSync("/output/"+n.slice(0,-2)+"out",s+p)
